@@ -36,3 +36,13 @@ function updateMessage(contact:messagingDetails, newMessage:string): messagingDe
 console.log(updateMessage(contactus1, "How are you doing james?"))
 console.log(contactus1);
 console.log(contactus2);
+
+function convertObjectToArray(obj: Record<string, any>): Array<{ key: string; value: any }> {
+    const result: Array<{ key: string; value: any }> = [];
+    for (const key in obj) {
+        if (obj.hasOwnProperty(key)) {
+            result.push({ key: key, value: obj[key] });
+        }
+    }
+    return result;
+}
